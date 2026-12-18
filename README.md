@@ -1,4 +1,13 @@
-# آموزش عملی تست نفوذ و WiFi   
+# آموزش عملی تست نفوذ و WiFi         
+  
+  > [!IMPORTANT]
+> **نکته** این مخزن صرفا با اهداف آموزشی و افزایش آگاهی در حوزه امنیت شبکه‌ های بی‌ سیم (Wireless Security) تهیه شده. تمامی آزمایش‌ ها باید تنها در محیط‌ های ایزوله، آزمایشگاهی و بر روی شبکه ‌های متعلق به خودتان انجام شوند. هرگونه استفاده غیرمجاز از این مطالب بر عهده شخص کاربر است.  
+    
+  
+ > [!IMPORTANT]
+> **Disclaimer:** This repository is created strictly for educational purposes and to raise awareness about wireless network security. All techniques and tools demonstrated here should only be tested in authorized lab environments or on networks you own. The author assumes no responsibility for any misuse of this information.
+
+
   
   
   
